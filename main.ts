@@ -16,7 +16,7 @@
 // The closing turn reframes that concern as a crime with extra steps,
 // which gives the sentence its punch without needing any explanation.
 //
-// This program is intentionally boring everywhere except the joke:
+// This program is deliberately plain everywhere except the joke itself:
 //   * Node 22, no dependencies, no network, no clock, no randomness.
 //   * The line is assembled from fixed fragments, so every run is
 //     byte-for-byte deterministic.
